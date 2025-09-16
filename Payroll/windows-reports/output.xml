@@ -1,0 +1,1433 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.2 (Python 3.12.8 on win32)" generated="2025-09-15T15:36:59.513571" rpa="false" schemaversion="5">
+<suite id="s1" name="Payroll" source="C:\project\dost-gitlab\Payroll\Test_cases">
+<suite id="s1-s1" name="Employee Login User" source="C:\project\dost-gitlab\Payroll\Test_cases\Employee_Login_User.robot">
+<test id="s1-s1-t1" name="Verify that user can login as an employee user with valid credentials" line="10">
+<kw name="Launch browser chrome" owner="General_Controller" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:00.430467" level="INFO">Opening browser 'chrome' to base url 'https://hrlite-sandbox.asti.dost.gov.ph/qa/index.php?r=site/login'.</msg>
+<arg>${url}</arg>
+<arg>${browser1}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-15T15:37:00.430467" elapsed="13.025617"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-15T15:37:13.456084" elapsed="0.050763"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-09-15T15:37:13.506847" elapsed="0.002995"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:37:13.509842" level="INFO">${tcname} = Verify that user can login as an employee user with valid credentials</msg>
+<arg>${tcname}</arg>
+<arg>${TEST_NAME}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2025-09-15T15:37:13.509842" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:37:00.430467" elapsed="13.079375"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:13.510842" level="INFO">Typing text 'TU01' into text field 'xpath://input[@id="LoginForm_username"]'.</msg>
+<arg>${Login_username_field}</arg>
+<arg>TU01</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:37:13.510842" elapsed="0.218124"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:13.730037" level="INFO">Typing password into text field 'xpath://input[@id="LoginForm_password"]'.</msg>
+<msg time="2025-09-15T15:37:13.786544" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${Login_password_field}</arg>
+<arg>@Password123</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:37:13.730037" elapsed="0.158656"/>
+</kw>
+<kw name="Take Screenshot TestRail" owner="General_Controller">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:37:13.889694" level="INFO">${screenshot_dir} = Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with valid credentials</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots${/}${SUITE_NAME}${/}${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-15T15:37:13.888693" elapsed="0.001001"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-15T15:37:13.893080" level="INFO" html="true">Created directory '&lt;a href="file://C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with valid credentials"&gt;C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with valid credentials&lt;/a&gt;'.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-15T15:37:13.889694" elapsed="0.003386"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:14.214416" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Payroll.Employee%20Login%20User/Verify%20that%20user%20can%20login%20as%20an%20employee%20user%20with%20valid%20credentials/Verify%20that%20user%20can%20login%20as%20an%20employee%20user%20with%20valid%20credentials-screenshot-1.png"&gt;&lt;img src="Screenshots/Payroll.Employee%20Login%20User/Verify%20that%20user%20can%20login%20as%20an%20employee%20user%20with%20valid%20credentials/Verify%20that%20user%20can%20login%20as%20an%20employee%20user%20with%20valid%20credentials-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-15T15:37:14.214416" level="INFO">${path} = C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with valid credentials\Verify that user can login as an employee u...</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-15T15:37:13.894083" elapsed="0.320333"/>
+</kw>
+<kw name="Set TestRail Property" owner="General_Controller">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-15T15:37:14.214416" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with valid credentials\Verify that user can login as an employee user with valid credentials-screenshot-1.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-15T15:37:14.214416" elapsed="0.000000"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-15T15:37:14.214416" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:37:13.888693" elapsed="0.325723"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:14.214416" level="INFO">Clicking button 'xpath://button[@class="btn pull-right btn-primary btn-lg"]'.</msg>
+<arg>${Login_Login_button}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:37:14.214416" elapsed="0.425819"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:37:16.641832" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:37:14.641513" elapsed="2.000319"/>
+</kw>
+<kw name="Accept Term Handle" owner="General_Controller">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Home_accept_term}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-15T15:37:16.641832" elapsed="0.104162"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:16.747032" level="INFO">Clicking element 'xpath://input[@id='acceptTerms']'.</msg>
+<arg>${Home_accept_term}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:37:16.745994" elapsed="0.151663"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:16.898274" level="INFO">Clicking button 'xpath://button[@id='continueBtn']'.</msg>
+<arg>${Home_term_continue_btn}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:37:16.898274" elapsed="0.230922"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:37:18.129825" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:37:17.129196" elapsed="1.000629"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:37:16.641832" elapsed="1.487993"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:37:20.130161" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:37:18.129825" elapsed="2.000336"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Home_elements}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-15T15:37:20.130161" elapsed="0.032521"/>
+</kw>
+<kw name="Take Screenshot TestRail" owner="General_Controller">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:37:20.163747" level="INFO">${screenshot_dir} = Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with valid credentials</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots${/}${SUITE_NAME}${/}${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-15T15:37:20.162682" elapsed="0.001065"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-15T15:37:20.163747" level="INFO" html="true">Directory '&lt;a href="file://C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with valid credentials"&gt;C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with valid credentials&lt;/a&gt;' already exists.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-15T15:37:20.163747" elapsed="0.000000"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:20.332306" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Payroll.Employee%20Login%20User/Verify%20that%20user%20can%20login%20as%20an%20employee%20user%20with%20valid%20credentials/Verify%20that%20user%20can%20login%20as%20an%20employee%20user%20with%20valid%20credentials-screenshot-2.png"&gt;&lt;img src="Screenshots/Payroll.Employee%20Login%20User/Verify%20that%20user%20can%20login%20as%20an%20employee%20user%20with%20valid%20credentials/Verify%20that%20user%20can%20login%20as%20an%20employee%20user%20with%20valid%20credentials-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-15T15:37:20.332306" level="INFO">${path} = C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with valid credentials\Verify that user can login as an employee u...</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-15T15:37:20.163747" elapsed="0.168559"/>
+</kw>
+<kw name="Set TestRail Property" owner="General_Controller">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-15T15:37:20.333565" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with valid credentials\Verify that user can login as an employee user with valid credentials-screenshot-1.png 
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with valid credentials\Verify that user can login as an employee user with valid credentials-screenshot-2.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-15T15:37:20.333565" elapsed="0.000000"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-15T15:37:20.332306" elapsed="0.001259"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:37:20.162682" elapsed="0.170883"/>
+</kw>
+<kw name="Close Test Browser" owner="General_Controller" type="TEARDOWN">
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${TEST_STATUS}' != 'PASS'</arg>
+<arg>Take Screenshot And Report</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-09-15T15:37:20.334519" elapsed="0.000000"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-09-15T15:37:20.334519" elapsed="3.854457"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:37:20.334519" elapsed="3.854457"/>
+</kw>
+<doc>
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with valid credentials\Verify that user can login as an employee user with valid credentials-screenshot-1.png 
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with valid credentials\Verify that user can login as an employee user with valid credentials-screenshot-2.png</doc>
+<status status="PASS" start="2025-09-15T15:37:00.430467" elapsed="23.758509"/>
+</test>
+<test id="s1-s1-t2" name="Verify that user can login as an employee user with invalid credentials" line="21">
+<kw name="Launch browser chrome" owner="General_Controller" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:24.188976" level="INFO">Opening browser 'chrome' to base url 'https://hrlite-sandbox.asti.dost.gov.ph/qa/index.php?r=site/login'.</msg>
+<arg>${url}</arg>
+<arg>${browser1}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-15T15:37:24.188976" elapsed="6.794704"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-15T15:37:30.984673" elapsed="0.053936"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-09-15T15:37:31.039623" elapsed="0.000996"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:37:31.041630" level="INFO">${tcname} = Verify that user can login as an employee user with invalid credentials</msg>
+<arg>${tcname}</arg>
+<arg>${TEST_NAME}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2025-09-15T15:37:31.040619" elapsed="0.001011"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:37:24.188976" elapsed="6.852654"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:31.041630" level="INFO">Typing text 'TU01' into text field 'xpath://input[@id="LoginForm_username"]'.</msg>
+<arg>${Login_username_field}</arg>
+<arg>TU01</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:37:31.041630" elapsed="0.145673"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:31.188455" level="INFO">Typing password into text field 'xpath://input[@id="LoginForm_password"]'.</msg>
+<msg time="2025-09-15T15:37:31.251885" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${Login_password_field}</arg>
+<arg>@Password1236</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:37:31.188455" elapsed="0.137198"/>
+</kw>
+<kw name="Take Screenshot TestRail" owner="General_Controller">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:37:31.326673" level="INFO">${screenshot_dir} = Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with invalid credentials</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots${/}${SUITE_NAME}${/}${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-15T15:37:31.326673" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-15T15:37:31.327671" level="INFO" html="true">Created directory '&lt;a href="file://C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with invalid credentials"&gt;C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with invalid credentials&lt;/a&gt;'.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-15T15:37:31.326673" elapsed="0.001997"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:31.599362" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Payroll.Employee%20Login%20User/Verify%20that%20user%20can%20login%20as%20an%20employee%20user%20with%20invalid%20credentials/Verify%20that%20user%20can%20login%20as%20an%20employee%20user%20with%20invalid%20credentials-screenshot-1.png"&gt;&lt;img src="Screenshots/Payroll.Employee%20Login%20User/Verify%20that%20user%20can%20login%20as%20an%20employee%20user%20with%20invalid%20credentials/Verify%20that%20user%20can%20login%20as%20an%20employee%20user%20with%20invalid%20credentials-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-15T15:37:31.600358" level="INFO">${path} = C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with invalid credentials\Verify that user can login as an employee...</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-15T15:37:31.328670" elapsed="0.271688"/>
+</kw>
+<kw name="Set TestRail Property" owner="General_Controller">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-15T15:37:31.602638" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with invalid credentials\Verify that user can login as an employee user with invalid credentials-screenshot-1.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-15T15:37:31.601619" elapsed="0.001019"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-15T15:37:31.600358" elapsed="0.002280"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:37:31.326673" elapsed="0.275965"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:31.603641" level="INFO">Clicking button 'xpath://button[@class="btn pull-right btn-primary btn-lg"]'.</msg>
+<arg>${Login_Login_button}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:37:31.603641" elapsed="2.950915"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Login_incorrect_credential_warning}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-15T15:37:34.555640" elapsed="0.034170"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:37:35.591588" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:37:34.590825" elapsed="1.000763"/>
+</kw>
+<kw name="Take Screenshot TestRail" owner="General_Controller">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:37:35.591588" level="INFO">${screenshot_dir} = Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with invalid credentials</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots${/}${SUITE_NAME}${/}${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-15T15:37:35.591588" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-15T15:37:35.591588" level="INFO" html="true">Directory '&lt;a href="file://C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with invalid credentials"&gt;C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with invalid credentials&lt;/a&gt;' already exists.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-15T15:37:35.591588" elapsed="0.000000"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:35.837802" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Payroll.Employee%20Login%20User/Verify%20that%20user%20can%20login%20as%20an%20employee%20user%20with%20invalid%20credentials/Verify%20that%20user%20can%20login%20as%20an%20employee%20user%20with%20invalid%20credentials-screenshot-2.png"&gt;&lt;img src="Screenshots/Payroll.Employee%20Login%20User/Verify%20that%20user%20can%20login%20as%20an%20employee%20user%20with%20invalid%20credentials/Verify%20that%20user%20can%20login%20as%20an%20employee%20user%20with%20invalid%20credentials-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-15T15:37:35.837802" level="INFO">${path} = C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with invalid credentials\Verify that user can login as an employee...</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-15T15:37:35.591588" elapsed="0.246214"/>
+</kw>
+<kw name="Set TestRail Property" owner="General_Controller">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-15T15:37:35.837802" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with invalid credentials\Verify that user can login as an employee user with invalid credentials-screenshot-1.png 
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with invalid credentials\Verify that user can login as an employee user with invalid credentials-screenshot-2.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-15T15:37:35.837802" elapsed="0.000000"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-15T15:37:35.837802" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:37:35.591588" elapsed="0.246214"/>
+</kw>
+<kw name="Close Test Browser" owner="General_Controller" type="TEARDOWN">
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${TEST_STATUS}' != 'PASS'</arg>
+<arg>Take Screenshot And Report</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-09-15T15:37:35.837802" elapsed="0.000000"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-09-15T15:37:35.837802" elapsed="3.534692"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:37:35.837802" elapsed="3.534692"/>
+</kw>
+<doc>
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with invalid credentials\Verify that user can login as an employee user with invalid credentials-screenshot-1.png 
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that user can login as an employee user with invalid credentials\Verify that user can login as an employee user with invalid credentials-screenshot-2.png</doc>
+<status status="PASS" start="2025-09-15T15:37:24.188976" elapsed="15.183518"/>
+</test>
+<test id="s1-s1-t3" name="Verify that there is a dropdown menu after clicking the name of the user" line="29">
+<kw name="Launch browser chrome" owner="General_Controller" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:39.376956" level="INFO">Opening browser 'chrome' to base url 'https://hrlite-sandbox.asti.dost.gov.ph/qa/index.php?r=site/login'.</msg>
+<arg>${url}</arg>
+<arg>${browser1}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-15T15:37:39.376956" elapsed="7.113939"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-15T15:37:46.491907" elapsed="0.039785"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-09-15T15:37:46.531692" elapsed="0.002011"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:37:46.534711" level="INFO">${tcname} = Verify that there is a dropdown menu after clicking the name of the user</msg>
+<arg>${tcname}</arg>
+<arg>${TEST_NAME}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2025-09-15T15:37:46.533703" elapsed="0.001008"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:37:39.372494" elapsed="7.162217"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:46.535703" level="INFO">Typing text 'TU01' into text field 'xpath://input[@id="LoginForm_username"]'.</msg>
+<arg>${Login_username_field}</arg>
+<arg>TU01</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:37:46.535703" elapsed="0.181417"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:46.718265" level="INFO">Typing password into text field 'xpath://input[@id="LoginForm_password"]'.</msg>
+<msg time="2025-09-15T15:37:46.775121" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${Login_password_field}</arg>
+<arg>@Password123</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:37:46.718265" elapsed="0.132498"/>
+</kw>
+<kw name="Take Screenshot TestRail" owner="General_Controller">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:37:46.851782" level="INFO">${screenshot_dir} = Screenshots\Payroll.Employee Login User\Verify that there is a dropdown menu after clicking the name of the user</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots${/}${SUITE_NAME}${/}${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-15T15:37:46.851782" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-15T15:37:46.852781" level="INFO" html="true">Created directory '&lt;a href="file://C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Employee Login User\Verify that there is a dropdown menu after clicking the name of the user"&gt;C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Employee Login User\Verify that there is a dropdown menu after clicking the name of the user&lt;/a&gt;'.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-15T15:37:46.851782" elapsed="0.000999"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:47.072291" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Payroll.Employee%20Login%20User/Verify%20that%20there%20is%20a%20dropdown%20menu%20after%20clicking%20the%20name%20of%20the%20user/Verify%20that%20there%20is%20a%20dropdown%20menu%20after%20clicking%20the%20name%20of%20the%20user-screenshot-1.png"&gt;&lt;img src="Screenshots/Payroll.Employee%20Login%20User/Verify%20that%20there%20is%20a%20dropdown%20menu%20after%20clicking%20the%20name%20of%20the%20user/Verify%20that%20there%20is%20a%20dropdown%20menu%20after%20clicking%20the%20name%20of%20the%20user-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-15T15:37:47.072291" level="INFO">${path} = C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that there is a dropdown menu after clicking the name of the user\Verify that there is a dropdown menu aft...</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-15T15:37:46.854629" elapsed="0.217662"/>
+</kw>
+<kw name="Set TestRail Property" owner="General_Controller">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-15T15:37:47.072291" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that there is a dropdown menu after clicking the name of the user\Verify that there is a dropdown menu after clicking the name of the user-screenshot-1.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-15T15:37:47.072291" elapsed="0.000000"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-15T15:37:47.072291" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:37:46.850763" elapsed="0.221528"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:47.072291" level="INFO">Clicking button 'xpath://button[@class="btn pull-right btn-primary btn-lg"]'.</msg>
+<arg>${Login_Login_button}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:37:47.072291" elapsed="0.341506"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:37:49.416188" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:37:47.414756" elapsed="2.001432"/>
+</kw>
+<kw name="Accept Term Handle" owner="General_Controller">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Home_accept_term}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-15T15:37:49.416188" elapsed="0.062064"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:49.478252" level="INFO">Clicking element 'xpath://input[@id='acceptTerms']'.</msg>
+<arg>${Home_accept_term}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:37:49.478252" elapsed="0.157415"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:49.636806" level="INFO">Clicking button 'xpath://button[@id='continueBtn']'.</msg>
+<arg>${Home_term_continue_btn}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:37:49.636806" elapsed="0.197759"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:37:50.835346" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:37:49.834565" elapsed="1.000781"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:37:49.416188" elapsed="1.419158"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:37:52.836002" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:37:50.835346" elapsed="2.000656"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Home_elements}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-15T15:37:52.836002" elapsed="0.045932"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:52.881934" level="INFO">Clicking element 'xpath://span[text()='Settings ']'.</msg>
+<arg>${Home_settings_dd_click}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:37:52.881934" elapsed="0.225607"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:37:54.107560" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:37:53.107541" elapsed="1.000019"/>
+</kw>
+<kw name="Take Screenshot TestRail" owner="General_Controller">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:37:54.109634" level="INFO">${screenshot_dir} = Screenshots\Payroll.Employee Login User\Verify that there is a dropdown menu after clicking the name of the user</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots${/}${SUITE_NAME}${/}${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-15T15:37:54.109634" elapsed="0.000967"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-15T15:37:54.111734" level="INFO" html="true">Directory '&lt;a href="file://C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Employee Login User\Verify that there is a dropdown menu after clicking the name of the user"&gt;C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Employee Login User\Verify that there is a dropdown menu after clicking the name of the user&lt;/a&gt;' already exists.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-15T15:37:54.110601" elapsed="0.001133"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:54.235985" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Payroll.Employee%20Login%20User/Verify%20that%20there%20is%20a%20dropdown%20menu%20after%20clicking%20the%20name%20of%20the%20user/Verify%20that%20there%20is%20a%20dropdown%20menu%20after%20clicking%20the%20name%20of%20the%20user-screenshot-2.png"&gt;&lt;img src="Screenshots/Payroll.Employee%20Login%20User/Verify%20that%20there%20is%20a%20dropdown%20menu%20after%20clicking%20the%20name%20of%20the%20user/Verify%20that%20there%20is%20a%20dropdown%20menu%20after%20clicking%20the%20name%20of%20the%20user-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-15T15:37:54.235985" level="INFO">${path} = C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that there is a dropdown menu after clicking the name of the user\Verify that there is a dropdown menu aft...</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-15T15:37:54.111734" elapsed="0.124251"/>
+</kw>
+<kw name="Set TestRail Property" owner="General_Controller">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-15T15:37:54.235985" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that there is a dropdown menu after clicking the name of the user\Verify that there is a dropdown menu after clicking the name of the user-screenshot-1.png 
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that there is a dropdown menu after clicking the name of the user\Verify that there is a dropdown menu after clicking the name of the user-screenshot-2.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-15T15:37:54.235985" elapsed="0.000000"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-15T15:37:54.235985" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:37:54.107560" elapsed="0.128425"/>
+</kw>
+<kw name="Close Test Browser" owner="General_Controller" type="TEARDOWN">
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${TEST_STATUS}' != 'PASS'</arg>
+<arg>Take Screenshot And Report</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-09-15T15:37:54.235985" elapsed="0.000000"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-09-15T15:37:54.235985" elapsed="3.896301"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:37:54.235985" elapsed="3.896815"/>
+</kw>
+<doc>
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that there is a dropdown menu after clicking the name of the user\Verify that there is a dropdown menu after clicking the name of the user-screenshot-1.png 
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Employee Login User\Verify that there is a dropdown menu after clicking the name of the user\Verify that there is a dropdown menu after clicking the name of the user-screenshot-2.png</doc>
+<status status="PASS" start="2025-09-15T15:37:39.372494" elapsed="18.760306"/>
+</test>
+<status status="PASS" start="2025-09-15T15:36:59.582676" elapsed="58.550124"/>
+</suite>
+<suite id="s1-s2" name="Manage Payroll Information" source="C:\project\dost-gitlab\Payroll\Test_cases\Manage_Payroll_Information.robot">
+<test id="s1-s2-t1" name="Verify that user is able to view Manage Payroll Information page" line="12">
+<kw name="Launch browser chrome" owner="General_Controller" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:37:58.300070" level="INFO">Opening browser 'chrome' to base url 'https://hrlite-sandbox.asti.dost.gov.ph/qa/index.php?r=site/login'.</msg>
+<arg>${url}</arg>
+<arg>${browser1}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-15T15:37:58.300070" elapsed="7.166719"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-15T15:38:05.466789" elapsed="0.043724"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-09-15T15:38:05.510513" elapsed="0.002007"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:38:05.512520" level="INFO">${tcname} = Verify that user is able to view Manage Payroll Information page</msg>
+<arg>${tcname}</arg>
+<arg>${TEST_NAME}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2025-09-15T15:38:05.512520" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:37:58.300070" elapsed="7.213451"/>
+</kw>
+<kw name="Login admin" owner="General_Controller">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:05.514518" level="INFO">Typing text 'numberone' into text field 'xpath://input[@id="LoginForm_username"]'.</msg>
+<arg>${Login_username_field}</arg>
+<arg>numberone</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:05.513521" elapsed="0.174512"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:05.689032" level="INFO">Typing password into text field 'xpath://input[@id="LoginForm_password"]'.</msg>
+<msg time="2025-09-15T15:38:05.752836" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${Login_password_field}</arg>
+<arg>@Password123</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:05.689032" elapsed="0.129061"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:05.818093" level="INFO">Clicking button 'xpath://button[@class="btn pull-right btn-primary btn-lg"]'.</msg>
+<arg>${Login_Login_button}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:05.818093" elapsed="2.418692"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:38:11.237099" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:38:08.236785" elapsed="3.000314"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:38:05.513521" elapsed="5.723578"/>
+</kw>
+<kw name="Accept Term Handle" owner="General_Controller">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Home_accept_term}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-15T15:38:11.239186" elapsed="0.086705"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:11.325891" level="INFO">Clicking element 'xpath://input[@id='acceptTerms']'.</msg>
+<arg>${Home_accept_term}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:11.325891" elapsed="0.198362"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:11.524253" level="INFO">Clicking button 'xpath://button[@id='continueBtn']'.</msg>
+<arg>${Home_term_continue_btn}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:11.524253" elapsed="0.134880"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:38:12.659432" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:38:11.659133" elapsed="1.000299"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:38:11.239186" elapsed="1.420246"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:38:13.660005" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:38:12.659432" elapsed="1.000573"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:13.661608" level="INFO">Clicking element 'xpath://span[text()='Payroll']'.</msg>
+<arg>${Home_Payroll_dd}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:13.660005" elapsed="0.212051"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:38:14.873587" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:38:13.872056" elapsed="1.001531"/>
+</kw>
+<kw name="Take Screenshot TestRail" owner="General_Controller">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:38:14.873587" level="INFO">${screenshot_dir} = Screenshots\Payroll.Manage Payroll Information\Verify that user is able to view Manage Payroll Information page</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots${/}${SUITE_NAME}${/}${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-15T15:38:14.873587" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-15T15:38:14.873587" level="INFO" html="true">Created directory '&lt;a href="file://C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to view Manage Payroll Information page"&gt;C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to view Manage Payroll Information page&lt;/a&gt;'.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-15T15:38:14.873587" elapsed="0.000000"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:14.989921" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Payroll.Manage%20Payroll%20Information/Verify%20that%20user%20is%20able%20to%20view%20Manage%20Payroll%20Information%20page/Verify%20that%20user%20is%20able%20to%20view%20Manage%20Payroll%20Information%20page-screenshot-1.png"&gt;&lt;img src="Screenshots/Payroll.Manage%20Payroll%20Information/Verify%20that%20user%20is%20able%20to%20view%20Manage%20Payroll%20Information%20page/Verify%20that%20user%20is%20able%20to%20view%20Manage%20Payroll%20Information%20page-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-15T15:38:14.989921" level="INFO">${path} = C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to view Manage Payroll Information page\Verify that user is able to view Manage P...</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-15T15:38:14.880373" elapsed="0.109548"/>
+</kw>
+<kw name="Set TestRail Property" owner="General_Controller">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-15T15:38:14.990949" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to view Manage Payroll Information page\Verify that user is able to view Manage Payroll Information page-screenshot-1.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-15T15:38:14.990949" elapsed="0.000971"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-15T15:38:14.990949" elapsed="0.000971"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:38:14.873587" elapsed="0.118333"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:14.992928" level="INFO">Clicking element 'xpath://a[text()='Manage Payroll Information']'.</msg>
+<arg>${Home_Payroll_Manage_Payroll}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:14.992928" elapsed="0.938781"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:38:16.934501" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:38:15.933883" elapsed="1.000618"/>
+</kw>
+<kw name="Take Screenshot TestRail" owner="General_Controller">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:38:16.934501" level="INFO">${screenshot_dir} = Screenshots\Payroll.Manage Payroll Information\Verify that user is able to view Manage Payroll Information page</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots${/}${SUITE_NAME}${/}${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-15T15:38:16.934501" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-15T15:38:16.934501" level="INFO" html="true">Directory '&lt;a href="file://C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to view Manage Payroll Information page"&gt;C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to view Manage Payroll Information page&lt;/a&gt;' already exists.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-15T15:38:16.934501" elapsed="0.000000"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:17.086931" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Payroll.Manage%20Payroll%20Information/Verify%20that%20user%20is%20able%20to%20view%20Manage%20Payroll%20Information%20page/Verify%20that%20user%20is%20able%20to%20view%20Manage%20Payroll%20Information%20page-screenshot-2.png"&gt;&lt;img src="Screenshots/Payroll.Manage%20Payroll%20Information/Verify%20that%20user%20is%20able%20to%20view%20Manage%20Payroll%20Information%20page/Verify%20that%20user%20is%20able%20to%20view%20Manage%20Payroll%20Information%20page-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-15T15:38:17.086931" level="INFO">${path} = C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to view Manage Payroll Information page\Verify that user is able to view Manage P...</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-15T15:38:16.934501" elapsed="0.152430"/>
+</kw>
+<kw name="Set TestRail Property" owner="General_Controller">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-15T15:38:17.087527" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to view Manage Payroll Information page\Verify that user is able to view Manage Payroll Information page-screenshot-1.png 
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to view Manage Payroll Information page\Verify that user is able to view Manage Payroll Information page-screenshot-2.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-15T15:38:17.087527" elapsed="0.000000"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-15T15:38:17.087527" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:38:16.934501" elapsed="0.153026"/>
+</kw>
+<kw name="Close Test Browser" owner="General_Controller" type="TEARDOWN">
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${TEST_STATUS}' != 'PASS'</arg>
+<arg>Take Screenshot And Report</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-09-15T15:38:17.087527" elapsed="0.000000"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-09-15T15:38:17.087527" elapsed="3.867204"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:38:17.087527" elapsed="3.867204"/>
+</kw>
+<doc>
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to view Manage Payroll Information page\Verify that user is able to view Manage Payroll Information page-screenshot-1.png 
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to view Manage Payroll Information page\Verify that user is able to view Manage Payroll Information page-screenshot-2.png</doc>
+<status status="PASS" start="2025-09-15T15:37:58.300070" elapsed="22.654661"/>
+</test>
+<test id="s1-s2-t2" name="Verify that user is able to deactivate an entry" line="22">
+<kw name="Launch browser chrome" owner="General_Controller" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:20.954731" level="INFO">Opening browser 'chrome' to base url 'https://hrlite-sandbox.asti.dost.gov.ph/qa/index.php?r=site/login'.</msg>
+<arg>${url}</arg>
+<arg>${browser1}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-15T15:38:20.954731" elapsed="6.943046"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-15T15:38:27.897777" elapsed="0.037141"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-09-15T15:38:27.934918" elapsed="0.001998"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:38:27.936916" level="INFO">${tcname} = Verify that user is able to deactivate an entry</msg>
+<arg>${tcname}</arg>
+<arg>${TEST_NAME}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2025-09-15T15:38:27.936916" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:38:20.954731" elapsed="6.982185"/>
+</kw>
+<kw name="Login admin" owner="General_Controller">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:27.939917" level="INFO">Typing text 'numberone' into text field 'xpath://input[@id="LoginForm_username"]'.</msg>
+<arg>${Login_username_field}</arg>
+<arg>numberone</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:27.937916" elapsed="0.214519"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:28.152435" level="INFO">Typing password into text field 'xpath://input[@id="LoginForm_password"]'.</msg>
+<msg time="2025-09-15T15:38:28.214363" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${Login_password_field}</arg>
+<arg>@Password123</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:28.152435" elapsed="0.133678"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:28.286113" level="INFO">Clicking button 'xpath://button[@class="btn pull-right btn-primary btn-lg"]'.</msg>
+<arg>${Login_Login_button}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:28.286113" elapsed="2.423631"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:38:33.711100" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:38:30.710264" elapsed="3.000836"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:38:27.937916" elapsed="5.773184"/>
+</kw>
+<kw name="Accept Term Handle" owner="General_Controller">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Home_accept_term}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-15T15:38:33.711100" elapsed="0.070522"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:33.781622" level="INFO">Clicking element 'xpath://input[@id='acceptTerms']'.</msg>
+<arg>${Home_accept_term}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:33.781622" elapsed="0.206966"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:33.988588" level="INFO">Clicking button 'xpath://button[@id='continueBtn']'.</msg>
+<arg>${Home_term_continue_btn}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:33.988588" elapsed="0.162631"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:38:35.151640" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:38:34.151219" elapsed="1.000421"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:38:33.711100" elapsed="1.440540"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:38:36.153722" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:38:35.151640" elapsed="1.002082"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:36.155735" level="INFO">Clicking element 'xpath://span[text()='Payroll']'.</msg>
+<arg>${Home_Payroll_dd}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:36.153722" elapsed="0.115793"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:38:37.271377" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:38:36.270780" elapsed="1.000597"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:37.271377" level="INFO">Clicking element 'xpath://a[text()='Manage Payroll Information']'.</msg>
+<arg>${Home_Payroll_Manage_Payroll}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:37.271377" elapsed="0.905044"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:38:39.176842" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:38:38.176421" elapsed="1.000421"/>
+</kw>
+<kw name="Take Screenshot TestRail" owner="General_Controller">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:38:39.183136" level="INFO">${screenshot_dir} = Screenshots\Payroll.Manage Payroll Information\Verify that user is able to deactivate an entry</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots${/}${SUITE_NAME}${/}${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-15T15:38:39.181863" elapsed="0.002269"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-15T15:38:39.190586" level="INFO" html="true">Created directory '&lt;a href="file://C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to deactivate an entry"&gt;C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to deactivate an entry&lt;/a&gt;'.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-15T15:38:39.184132" elapsed="0.006454"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:39.312101" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Payroll.Manage%20Payroll%20Information/Verify%20that%20user%20is%20able%20to%20deactivate%20an%20entry/Verify%20that%20user%20is%20able%20to%20deactivate%20an%20entry-screenshot-1.png"&gt;&lt;img src="Screenshots/Payroll.Manage%20Payroll%20Information/Verify%20that%20user%20is%20able%20to%20deactivate%20an%20entry/Verify%20that%20user%20is%20able%20to%20deactivate%20an%20entry-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-15T15:38:39.312101" level="INFO">${path} = C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to deactivate an entry\Verify that user is able to deactivate an entry-screenshot...</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-15T15:38:39.191586" elapsed="0.120515"/>
+</kw>
+<kw name="Set TestRail Property" owner="General_Controller">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-15T15:38:39.319098" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to deactivate an entry\Verify that user is able to deactivate an entry-screenshot-1.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-15T15:38:39.319098" elapsed="0.000000"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-15T15:38:39.317801" elapsed="0.001297"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:38:39.180889" elapsed="0.138209"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:39.319098" level="INFO">Clicking element 'xpath://button[@id="advancedSearchShowBtn"]'.</msg>
+<arg>${Payroll_Manage_payroll_advance_search_btn}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:39.319098" elapsed="0.102965"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:38:40.422510" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:38:39.422063" elapsed="1.000447"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:40.423151" level="INFO">Typing text 'uno, numero' into text field 'xpath://input[@id="employeeName"]'.</msg>
+<arg>${Payroll_Manage_payroll_search_employee_name_field}</arg>
+<arg>uno, numero</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:40.423151" elapsed="0.193875"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:40.617026" level="INFO">Clicking button 'xpath://button[@id="yw0"]'.</msg>
+<arg>${Payroll_Manage_payroll_search_btn}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:40.617026" elapsed="0.384772"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:38:42.002259" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:38:41.001798" elapsed="1.000461"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:42.002259" level="INFO">Clicking element 'xpath://input[@id="PayrollInformation_id_0"]'.</msg>
+<arg>${Payroll_Manage_payroll_table_checkbox}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:42.002259" elapsed="0.114771"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:42.118019" level="INFO">Clicking button 'xpath://button[@id="deactivateBtn"]'.</msg>
+<arg>${Payroll_Manage_payroll_deactivate_btn}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:42.118019" elapsed="0.117823"/>
+</kw>
+<kw name="Handle Alert" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:42.236843" level="INFO">HANDLE::&lt;class 'NoneType'&gt;::None</msg>
+<arg>ACCEPT</arg>
+<doc>Handles the current alert and returns its message.</doc>
+<status status="PASS" start="2025-09-15T15:38:42.236843" elapsed="0.007007"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:38:43.246622" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:38:42.244843" elapsed="1.001779"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:43.270239" level="INFO">Element 'xpath://div[@id="jSuccess"]' is displayed.</msg>
+<arg>${Payroll_Manage_payroll_success_notif}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-15T15:38:43.246622" elapsed="0.023617"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:38:44.271913" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:38:43.270239" elapsed="1.001674"/>
+</kw>
+<kw name="Take Screenshot TestRail" owner="General_Controller">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:38:44.271913" level="INFO">${screenshot_dir} = Screenshots\Payroll.Manage Payroll Information\Verify that user is able to deactivate an entry</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots${/}${SUITE_NAME}${/}${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-15T15:38:44.271913" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-15T15:38:44.274876" level="INFO" html="true">Directory '&lt;a href="file://C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to deactivate an entry"&gt;C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to deactivate an entry&lt;/a&gt;' already exists.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-15T15:38:44.274876" elapsed="0.000000"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:44.442327" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Payroll.Manage%20Payroll%20Information/Verify%20that%20user%20is%20able%20to%20deactivate%20an%20entry/Verify%20that%20user%20is%20able%20to%20deactivate%20an%20entry-screenshot-2.png"&gt;&lt;img src="Screenshots/Payroll.Manage%20Payroll%20Information/Verify%20that%20user%20is%20able%20to%20deactivate%20an%20entry/Verify%20that%20user%20is%20able%20to%20deactivate%20an%20entry-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-15T15:38:44.442327" level="INFO">${path} = C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to deactivate an entry\Verify that user is able to deactivate an entry-screenshot...</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-15T15:38:44.274876" elapsed="0.167451"/>
+</kw>
+<kw name="Set TestRail Property" owner="General_Controller">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-15T15:38:44.444326" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to deactivate an entry\Verify that user is able to deactivate an entry-screenshot-1.png 
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to deactivate an entry\Verify that user is able to deactivate an entry-screenshot-2.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-15T15:38:44.443326" elapsed="0.001000"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-15T15:38:44.443326" elapsed="0.001000"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:38:44.271913" elapsed="0.172413"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:44.444326" level="INFO">Clicking element 'xpath://div[@id="jSuccess"]'.</msg>
+<arg>${Payroll_Manage_payroll_success_notif}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:44.444326" elapsed="0.166835"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:38:45.614044" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:38:44.612184" elapsed="1.001860"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:45.614044" level="INFO">Clicking element 'xpath://input[@id="PayrollInformation_id_0"]'.</msg>
+<arg>${Payroll_Manage_payroll_table_checkbox}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:45.614044" elapsed="0.167209"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:45.782252" level="INFO">Clicking button 'xpath://button[@id="activateBtn"]'.</msg>
+<arg>${Payroll_Manage_payroll_activate_btn}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:45.781253" elapsed="0.165142"/>
+</kw>
+<kw name="Handle Alert" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:45.947748" level="INFO">HANDLE::&lt;class 'NoneType'&gt;::None</msg>
+<arg>ACCEPT</arg>
+<doc>Handles the current alert and returns its message.</doc>
+<status status="PASS" start="2025-09-15T15:38:45.947748" elapsed="0.011453"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:38:46.961976" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:38:45.961309" elapsed="1.000667"/>
+</kw>
+<kw name="Close Test Browser" owner="General_Controller" type="TEARDOWN">
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${TEST_STATUS}' != 'PASS'</arg>
+<arg>Take Screenshot And Report</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-09-15T15:38:46.961976" elapsed="0.000000"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-09-15T15:38:46.961976" elapsed="4.103881"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:38:46.961976" elapsed="4.103881"/>
+</kw>
+<doc>
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to deactivate an entry\Verify that user is able to deactivate an entry-screenshot-1.png 
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Manage Payroll Information\Verify that user is able to deactivate an entry\Verify that user is able to deactivate an entry-screenshot-2.png</doc>
+<status status="PASS" start="2025-09-15T15:38:20.954731" elapsed="30.111126"/>
+</test>
+<status status="PASS" start="2025-09-15T15:37:58.132800" elapsed="52.933057"/>
+</suite>
+<suite id="s1-s3" name="Payroll User Login" source="C:\project\dost-gitlab\Payroll\Test_cases\Payroll_User_Login.robot">
+<test id="s1-s3-t1" name="Verify that user can login with valid credentials" line="10">
+<kw name="Launch browser chrome" owner="General_Controller" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:51.143879" level="INFO">Opening browser 'chrome' to base url 'https://hrlite-sandbox.asti.dost.gov.ph/qa/index.php?r=site/login'.</msg>
+<arg>${url}</arg>
+<arg>${browser1}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-15T15:38:51.143879" elapsed="7.178920"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-15T15:38:58.323797" elapsed="0.039185"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-09-15T15:38:58.362982" elapsed="0.000999"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:38:58.364982" level="INFO">${tcname} = Verify that user can login with valid credentials</msg>
+<arg>${tcname}</arg>
+<arg>${TEST_NAME}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2025-09-15T15:38:58.364982" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:38:51.143879" elapsed="7.221103"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:58.366992" level="INFO">Typing text 'numberone' into text field 'xpath://input[@id="LoginForm_username"]'.</msg>
+<arg>${Login_username_field}</arg>
+<arg>numberone</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:58.365999" elapsed="0.181641"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:58.548641" level="INFO">Typing password into text field 'xpath://input[@id="LoginForm_password"]'.</msg>
+<msg time="2025-09-15T15:38:58.610838" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${Login_password_field}</arg>
+<arg>@Password123</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:58.547640" elapsed="0.132789"/>
+</kw>
+<kw name="Take Screenshot TestRail" owner="General_Controller">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:38:58.681519" level="INFO">${screenshot_dir} = Screenshots\Payroll.Payroll User Login\Verify that user can login with valid credentials</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots${/}${SUITE_NAME}${/}${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-15T15:38:58.681519" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-15T15:38:58.685019" level="INFO" html="true">Created directory '&lt;a href="file://C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Payroll User Login\Verify that user can login with valid credentials"&gt;C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Payroll User Login\Verify that user can login with valid credentials&lt;/a&gt;'.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-15T15:38:58.681519" elapsed="0.004499"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:58.908890" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Payroll.Payroll%20User%20Login/Verify%20that%20user%20can%20login%20with%20valid%20credentials/Verify%20that%20user%20can%20login%20with%20valid%20credentials-screenshot-1.png"&gt;&lt;img src="Screenshots/Payroll.Payroll%20User%20Login/Verify%20that%20user%20can%20login%20with%20valid%20credentials/Verify%20that%20user%20can%20login%20with%20valid%20credentials-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-15T15:38:58.908890" level="INFO">${path} = C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Payroll User Login\Verify that user can login with valid credentials\Verify that user can login with valid credentials-screenshot-1.p...</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-15T15:38:58.686018" elapsed="0.222872"/>
+</kw>
+<kw name="Set TestRail Property" owner="General_Controller">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-15T15:38:58.909901" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Payroll User Login\Verify that user can login with valid credentials\Verify that user can login with valid credentials-screenshot-1.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-15T15:38:58.909901" elapsed="0.000000"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-15T15:38:58.909901" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:38:58.681519" elapsed="0.228382"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:38:58.910885" level="INFO">Clicking button 'xpath://button[@class="btn pull-right btn-primary btn-lg"]'.</msg>
+<arg>${Login_Login_button}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:38:58.910885" elapsed="2.268594"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:39:03.180678" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:39:01.180428" elapsed="2.000250"/>
+</kw>
+<kw name="Accept Term Handle" owner="General_Controller">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Home_accept_term}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-15T15:39:03.180678" elapsed="0.052094"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:39:03.233772" level="INFO">Clicking element 'xpath://input[@id='acceptTerms']'.</msg>
+<arg>${Home_accept_term}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:39:03.232772" elapsed="0.124838"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:39:03.359075" level="INFO">Clicking button 'xpath://button[@id='continueBtn']'.</msg>
+<arg>${Home_term_continue_btn}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:39:03.359075" elapsed="0.179157"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:39:04.538434" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:39:03.538232" elapsed="1.000202"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:39:03.180678" elapsed="1.357756"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:39:06.539014" level="INFO">Slept 2 seconds.</msg>
+<arg>2s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:39:04.538434" elapsed="2.000580"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Home_elements}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-15T15:39:06.539865" elapsed="0.032505"/>
+</kw>
+<kw name="Take Screenshot TestRail" owner="General_Controller">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:39:06.573473" level="INFO">${screenshot_dir} = Screenshots\Payroll.Payroll User Login\Verify that user can login with valid credentials</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots${/}${SUITE_NAME}${/}${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-15T15:39:06.573473" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-15T15:39:06.574470" level="INFO" html="true">Directory '&lt;a href="file://C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Payroll User Login\Verify that user can login with valid credentials"&gt;C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Payroll User Login\Verify that user can login with valid credentials&lt;/a&gt;' already exists.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-15T15:39:06.574470" elapsed="0.000000"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:39:06.677337" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Payroll.Payroll%20User%20Login/Verify%20that%20user%20can%20login%20with%20valid%20credentials/Verify%20that%20user%20can%20login%20with%20valid%20credentials-screenshot-2.png"&gt;&lt;img src="Screenshots/Payroll.Payroll%20User%20Login/Verify%20that%20user%20can%20login%20with%20valid%20credentials/Verify%20that%20user%20can%20login%20with%20valid%20credentials-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-15T15:39:06.677337" level="INFO">${path} = C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Payroll User Login\Verify that user can login with valid credentials\Verify that user can login with valid credentials-screenshot-2.p...</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-15T15:39:06.574470" elapsed="0.103864"/>
+</kw>
+<kw name="Set TestRail Property" owner="General_Controller">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-15T15:39:06.679334" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Payroll User Login\Verify that user can login with valid credentials\Verify that user can login with valid credentials-screenshot-1.png 
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Payroll User Login\Verify that user can login with valid credentials\Verify that user can login with valid credentials-screenshot-2.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-15T15:39:06.678334" elapsed="0.001000"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-15T15:39:06.678334" elapsed="0.001000"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:39:06.573473" elapsed="0.105861"/>
+</kw>
+<kw name="Close Test Browser" owner="General_Controller" type="TEARDOWN">
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${TEST_STATUS}' != 'PASS'</arg>
+<arg>Take Screenshot And Report</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-09-15T15:39:06.681350" elapsed="0.000000"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-09-15T15:39:06.681350" elapsed="3.776913"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:39:06.680331" elapsed="3.778916"/>
+</kw>
+<doc>
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Payroll User Login\Verify that user can login with valid credentials\Verify that user can login with valid credentials-screenshot-1.png 
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Payroll User Login\Verify that user can login with valid credentials\Verify that user can login with valid credentials-screenshot-2.png</doc>
+<status status="PASS" start="2025-09-15T15:38:51.143879" elapsed="19.315368"/>
+</test>
+<status status="PASS" start="2025-09-15T15:38:51.065857" elapsed="19.397427"/>
+</suite>
+<suite id="s1-s4" name="Personnel Records" source="C:\project\dost-gitlab\Payroll\Test_cases\Personnel_Records.robot">
+<test id="s1-s4-t1" name="Verify that user is able to click Personnel Records" line="10">
+<kw name="Launch browser chrome" owner="General_Controller" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:39:10.539906" level="INFO">Opening browser 'chrome' to base url 'https://hrlite-sandbox.asti.dost.gov.ph/qa/index.php?r=site/login'.</msg>
+<arg>${url}</arg>
+<arg>${browser1}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-09-15T15:39:10.539906" elapsed="6.966868"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-09-15T15:39:17.507782" elapsed="0.053608"/>
+</kw>
+<kw name="Set Browser Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2025-09-15T15:39:17.561390" elapsed="0.002001"/>
+</kw>
+<kw name="Set Global Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:39:17.563391" level="INFO">${tcname} = Verify that user is able to click Personnel Records</msg>
+<arg>${tcname}</arg>
+<arg>${TEST_NAME}</arg>
+<doc>Makes a variable available globally in all tests and suites.</doc>
+<status status="PASS" start="2025-09-15T15:39:17.563391" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:39:10.539906" elapsed="7.023485"/>
+</kw>
+<kw name="Login admin" owner="General_Controller">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:39:17.564390" level="INFO">Typing text 'numberone' into text field 'xpath://input[@id="LoginForm_username"]'.</msg>
+<arg>${Login_username_field}</arg>
+<arg>numberone</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:39:17.564390" elapsed="0.181243"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:39:17.746632" level="INFO">Typing password into text field 'xpath://input[@id="LoginForm_password"]'.</msg>
+<msg time="2025-09-15T15:39:17.799603" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${Login_password_field}</arg>
+<arg>@Password123</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:39:17.745633" elapsed="0.135490"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:39:17.882145" level="INFO">Clicking button 'xpath://button[@class="btn pull-right btn-primary btn-lg"]'.</msg>
+<arg>${Login_Login_button}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:39:17.881123" elapsed="2.369235"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:39:23.251297" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:39:20.250761" elapsed="3.000536"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:39:17.564390" elapsed="5.686907"/>
+</kw>
+<kw name="Accept Term Handle" owner="General_Controller">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${Home_accept_term}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-15T15:39:23.251297" elapsed="0.098004"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:39:23.349301" level="INFO">Clicking element 'xpath://input[@id='acceptTerms']'.</msg>
+<arg>${Home_accept_term}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:39:23.349301" elapsed="0.142120"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:39:23.491421" level="INFO">Clicking button 'xpath://button[@id='continueBtn']'.</msg>
+<arg>${Home_term_continue_btn}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:39:23.491421" elapsed="0.140191"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:39:24.632245" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:39:23.631612" elapsed="1.000633"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:39:23.251297" elapsed="1.380948"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:39:24.634625" level="INFO">Clicking element 'xpath://span[text()='Personnel Records']'.</msg>
+<arg>${Home_Personal_records_dd}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-09-15T15:39:24.632245" elapsed="0.105935"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:39:24.763665" level="INFO">Element 'xpath://a[text()='Employee Records']' is displayed.</msg>
+<arg>${Home_PR_Employee_Record_dd}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-09-15T15:39:24.738180" elapsed="0.025485"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-15T15:39:25.764296" level="INFO">Slept 1 second.</msg>
+<arg>1s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2025-09-15T15:39:24.763665" elapsed="1.000631"/>
+</kw>
+<kw name="Take Screenshot TestRail" owner="General_Controller">
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2025-09-15T15:39:25.764296" level="INFO">${screenshot_dir} = Screenshots\Payroll.Personnel Records\Verify that user is able to click Personnel Records</msg>
+<var>${screenshot_dir}</var>
+<arg>Screenshots${/}${SUITE_NAME}${/}${testname}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2025-09-15T15:39:25.764296" elapsed="0.000000"/>
+</kw>
+<kw name="Create Directory" owner="OperatingSystem">
+<msg time="2025-09-15T15:39:25.764296" level="INFO" html="true">Created directory '&lt;a href="file://C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Personnel Records\Verify that user is able to click Personnel Records"&gt;C:\project\dost-gitlab\Payroll\Screenshots\Payroll.Personnel Records\Verify that user is able to click Personnel Records&lt;/a&gt;'.</msg>
+<arg>${screenshot_dir}</arg>
+<doc>Creates the specified directory.</doc>
+<status status="PASS" start="2025-09-15T15:39:25.764296" elapsed="0.000000"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-09-15T15:39:25.917214" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="Screenshots/Payroll.Personnel%20Records/Verify%20that%20user%20is%20able%20to%20click%20Personnel%20Records/Verify%20that%20user%20is%20able%20to%20click%20Personnel%20Records-screenshot-1.png"&gt;&lt;img src="Screenshots/Payroll.Personnel%20Records/Verify%20that%20user%20is%20able%20to%20click%20Personnel%20Records/Verify%20that%20user%20is%20able%20to%20click%20Personnel%20Records-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-09-15T15:39:25.917214" level="INFO">${path} = C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Personnel Records\Verify that user is able to click Personnel Records\Verify that user is able to click Personnel Records-screenshot-...</msg>
+<var>${path}</var>
+<arg>filename=${screenshot_dir}${/}${tcname}-screenshot-{index}.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-09-15T15:39:25.764296" elapsed="0.152918"/>
+</kw>
+<kw name="Set TestRail Property" owner="General_Controller">
+<kw name="Set Test Documentation" owner="BuiltIn">
+<msg time="2025-09-15T15:39:25.917214" level="INFO">Set test documentation to:
+
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Personnel Records\Verify that user is able to click Personnel Records\Verify that user is able to click Personnel Records-screenshot-1.png</msg>
+<arg>${\n}- ${key}: ${value}</arg>
+<arg>append=True</arg>
+<doc>Sets documentation for the current test case.</doc>
+<status status="PASS" start="2025-09-15T15:39:25.917214" elapsed="0.000000"/>
+</kw>
+<arg>testrail_attachment</arg>
+<arg>${path}</arg>
+<status status="PASS" start="2025-09-15T15:39:25.917214" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:39:25.764296" elapsed="0.152918"/>
+</kw>
+<kw name="Close Test Browser" owner="General_Controller" type="TEARDOWN">
+<kw name="Run Keyword If" owner="BuiltIn">
+<arg>'${TEST_STATUS}' != 'PASS'</arg>
+<arg>Take Screenshot And Report</arg>
+<doc>Runs the given keyword with the given arguments, if ``condition`` is true.</doc>
+<status status="PASS" start="2025-09-15T15:39:25.933939" elapsed="0.000000"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-09-15T15:39:25.933939" elapsed="3.845622"/>
+</kw>
+<status status="PASS" start="2025-09-15T15:39:25.917214" elapsed="3.862347"/>
+</kw>
+<doc>
+- testrail_attachment: C:\project\dost-gitlab\Payroll\windows-reports\Screenshots\Payroll.Personnel Records\Verify that user is able to click Personnel Records\Verify that user is able to click Personnel Records-screenshot-1.png</doc>
+<status status="PASS" start="2025-09-15T15:39:10.526450" elapsed="19.253111"/>
+</test>
+<status status="PASS" start="2025-09-15T15:39:10.469058" elapsed="19.310503"/>
+</suite>
+<status status="PASS" start="2025-09-15T15:36:59.522129" elapsed="150.257432"/>
+</suite>
+<statistics>
+<total>
+<stat pass="7" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Payroll" id="s1" pass="7" fail="0" skip="0">Payroll</stat>
+<stat name="Employee Login User" id="s1-s1" pass="3" fail="0" skip="0">Payroll.Employee Login User</stat>
+<stat name="Manage Payroll Information" id="s1-s2" pass="2" fail="0" skip="0">Payroll.Manage Payroll Information</stat>
+<stat name="Payroll User Login" id="s1-s3" pass="1" fail="0" skip="0">Payroll.Payroll User Login</stat>
+<stat name="Personnel Records" id="s1-s4" pass="1" fail="0" skip="0">Payroll.Personnel Records</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

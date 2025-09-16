@@ -1,0 +1,7 @@
+Payroll_Manage_payroll_advance_search_btn: xpath://button[@id="advancedSearchShowBtn"]
+Payroll_Manage_payroll_search_employee_name_field: xpath://input[@id="employeeName"]
+Payroll_Manage_payroll_search_btn: xpath://button[@id="yw0"]
+Payroll_Manage_payroll_table_checkbox: xpath://input[@id="PayrollInformation_id_0"]
+Payroll_Manage_payroll_deactivate_btn: xpath://button[@id="deactivateBtn"]
+Payroll_Manage_payroll_activate_btn: xpath://button[@id="activateBtn"]
+Payroll_Manage_payroll_success_notif: xpath://div[@id="jSuccess"]

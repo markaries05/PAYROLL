@@ -1,0 +1,4 @@
+Login_username_field: xpath://input[@id="LoginForm_username"]
+Login_password_field: xpath://input[@id="LoginForm_password"]
+Login_Login_button:  xpath://button[@class="btn pull-right btn-primary btn-lg"]
+Login_incorrect_credential_warning: xpath://div[text()='Incorrect username or password.']

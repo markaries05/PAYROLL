@@ -1,0 +1,11 @@
+Home_elements: xpath://div[@class="breadcrumbs"]
+Home_accept_term: xpath://input[@id='acceptTerms']
+Home_term_continue_btn: xpath://button[@id='continueBtn']
+Home_settings_dd_click: xpath://span[text()='Settings ']
+Home_Personal_records_dd: xpath://span[text()='Personnel Records']
+Home_PR_Employee_Record_dd: xpath://a[text()='Employee Records']
+Home_Payroll_dd: xpath://span[text()='Payroll']
+Home_Payroll_Manage_Payroll: xpath://a[text()='Manage Payroll Information']
+
+Home_System_setup: xpath://span[text()='System Setup']
+

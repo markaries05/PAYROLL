@@ -1,0 +1,7 @@
+browser1: chrome
+browser2: firefox
+browser3: edge
+url:  https://hrlite-sandbox.asti.dost.gov.ph/qa/index.php?r=site/login
+short:  3s
+medium: 5s
+long: 10s
